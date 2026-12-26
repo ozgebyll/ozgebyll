@@ -1,6 +1,6 @@
 # 👋 Merhaba, ben Özge Beyoğlu  
 
-> 🎓 Burdur Mehmet Akif Ersoy Üniversitesi – Yazılım Mühendisliği öğrencisi  
+> 🎓Yazılım Mühendisi 
 > 💻 Python | Java | C | MySQL  
 > 🔗 LinkedIn: [linkedin.com/in/ozgebeyoglu](https://www.linkedin.com/in/özgebeyoğlu)  
 
